@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" fill="none" role="img" aria-label="M-STAY">
+  <defs>
+    <linearGradient id="gold" x1="40" y1="10" x2="160" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E8D6B3"/>
+      <stop offset="0.45" stop-color="#C9A84C"/>
+      <stop offset="1" stop-color="#9A7A2E"/>
+    </linearGradient>
+  </defs>
+  <!-- Stylized M: thick pillars + intertwined center -->
+  <g fill="url(#gold)">
+    <path d="M42 16h26v124H42V16zm90 0h26v124h-26V16z"/>
+    <path d="M68 16l36 124h-28L68 68V16z"/>
+    <path d="M132 16L96 140h28L132 68V16z"/>
+    <!-- ribbon swoosh -->
+    <path d="M78 118c22-40 48-68 78-84
+             c-8 14-22 36-38 62
+             c-10 16-20 28-28 36
+             c-4-4-8-10-12-14z"/>
+  </g>
+  <path d="M84 112c28-36 52-58 78-72"
+        stroke="#F0E0B0" stroke-width="2.4" stroke-linecap="round" fill="none" opacity="0.9"/>
+  <text x="100" y="188" text-anchor="middle"
+        font-family="DM Sans, Arial Black, Helvetica Neue, sans-serif"
+        font-size="28" font-weight="700" letter-spacing="0.28em"
+        fill="#111111">MSTAY</text>
+</svg>
